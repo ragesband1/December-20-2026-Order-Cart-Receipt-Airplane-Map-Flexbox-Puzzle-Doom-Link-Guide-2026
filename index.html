@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Cart Receipt Airplane Map Flexbox Puzzle Doom Link Guide 2026</title>
+  <style>
+    :root {
+      --bg-dark: #03050d;
+      --panel: rgba(8, 14, 30, 0.86);
+      --neon-cyan: #00f7ff;
+      --neon-magenta: #ff00e6;
+      --neon-green: #00ff99;
+      --neon-gold: #ffd000;
+      --neon-red: #ff2e4c;
+      --neon-purple: #a238ff;
+      --text: #eef7ff;
+      --muted: #94a8c7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #0c1b3a 0%, #050814 55%, #020308 100%);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      perspective: 1200px;
+    }
+
+    #vfxCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.35;
+      background:
+        radial-gradient(ellipse at 20% 10%, rgba(0, 255, 153, 0.35), transparent 55%),
+        radial-gradient(ellipse at 80% 15%, rgba(0, 247, 255, 0.3), transparent 55%),
+        radial-gradient(ellipse at 50% 80%, rgba(162, 56, 255, 0.25), transparent 60%);
+      filter: blur(40px);
+      animation: auroraDrift 14s ease-in-out infinite alternate;
+    }
+
+    @keyframes auroraDrift {
+      0% { transform: translateY(-2%) scale(1); filter: hue-rotate(0deg) blur(40px); }
+      100% { transform: translateY(3%) scale(1.08); filter: hue-rotate(45deg) blur(48px); }
+    }
+
+    .app-shell {
+      position: relative;
+      z-index: 2;
+      max-width: 1420px;
+      margin: 0 auto;
+      padding: 20px;
+      transition: transform 0.35s ease;
+    }
+
+    body.vr-active .app-shell {
+      transform: rotateX(4deg) scale(0.97);
+    }
+
+    .hero {
+      background: var(--panel);
+      border: 1px solid rgba(0, 247, 255, 0.35);
+      border-radius: 18px;
+      padding: 22px 26px;
+      box-shadow: 0 0 30px rgba(0, 247, 255, 0.16), inset 0 0 24px rgba(162, 56, 255, 0.12);
+      margin-bottom: 22px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.8vw, 2.3rem);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-green), var(--neon-gold), var(--neon-magenta));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .neon-btn {
+      background: rgba(8, 18, 40, 0.9);
+      color: var(--text);
+      border: 1.5px solid var(--neon-cyan);
+      padding: 10px 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.4px;
+      box-shadow: 0 0 10px rgba(0, 247, 255, 0.25);
+      transition: all 2s ease;
+    }
+
+    .neon-btn:hover {
+      background: rgba(0, 247, 255, 0.18);
+      border-color: var(--neon-green);
+      color: #fff;
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 0 24px var(--neon-cyan), 0 0 42px var(--neon-magenta), inset 0 0 14px rgba(255, 255, 255, 0.25);
+    }
+
+    .neon-btn.active {
+      border-color: var(--neon-gold);
+      box-shadow: 0 0 20px rgba(255, 208, 0, 0.65);
+      color: var(--neon-gold);
+    }
+
+    .status-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .status-strip strong {
+      color: var(--neon-cyan);
+    }
+
+    .flex-section {
+      margin-bottom: 24px;
+    }
+
+    .section-heading {
+      font-size: 1.15rem;
+      color: var(--neon-gold);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .flexbox-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .flex-title-card {
+      flex: 1 1 250px;
+      background: rgba(10, 18, 38, 0.88);
+      border: 1.5px solid rgba(0, 247, 255, 0.35);
+      border-radius: 14px;
+      padding: 14px 16px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      transition: all 2s ease;
+    }
+
+    .flex-title-card:hover {
+      border-color: var(--neon-magenta);
+      transform: translateY(-4px) scale(1.02);
+      box-shadow:
+        0 0 22px rgba(0, 247, 255, 0.65),
+        0 0 40px rgba(255, 0, 230, 0.45),
+        inset 0 0 18px rgba(0, 255, 153, 0.2);
+      background: linear-gradient(135deg, rgba(0, 247, 255, 0.16), rgba(162, 56, 255, 0.22));
+    }
+
+    .card-badge-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .badge {
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(0, 247, 255, 0.16);
+      color: var(--neon-cyan);
+      border: 1px solid rgba(0, 247, 255, 0.4);
+    }
+
+    .badge.external {
+      background: rgba(0, 255, 153, 0.15);
+      color: var(--neon-green);
+      border-color: rgba(0, 255, 153, 0.45);
+    }
+
+    .card-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+
+    .card-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .branch-block {
+      background: var(--panel);
+      border: 1px solid rgba(162, 56, 255, 0.35);
+      border-radius: 16px;
+      margin-bottom: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .branch-header {
+      padding: 14px 18px;
+      background: linear-gradient(90deg, rgba(0, 247, 255, 0.14), rgba(162, 56, 255, 0.18));
+      border-bottom: 1px solid rgba(0, 247, 255, 0.28);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .branch-header h2 {
+      font-size: 1.05rem;
+      color: var(--neon-green);
+      letter-spacing: 0.5px;
+    }
+
+    .branch-header span {
+      font-size: 0.8rem;
+      color: var(--neon-gold);
+      font-weight: 600;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 780px;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      vertical-align: middle;
+    }
+
+    th {
+      background: rgba(5, 10, 26, 0.9);
+      color: var(--neon-cyan);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    tbody tr {
+      transition: all 2s ease;
+    }
+
+    tbody tr:hover {
+      background: rgba(0, 247, 255, 0.08);
+    }
+
+    .table-link-btn {
+      background: rgba(0, 247, 255, 0.1);
+      color: #fff;
+      border: 1px solid rgba(0, 247, 255, 0.45);
+      border-radius: 10px;
+      padding: 8px 12px;
+      cursor: pointer;
+      font-weight: 700;
+      text-align: left;
+      width: 100%;
+      transition: all 2s ease;
+    }
+
+    .table-link-btn:hover {
+      border-color: var(--neon-gold);
+      box-shadow: 0 0 18px var(--neon-cyan), 0 0 32px var(--neon-purple);
+      transform: translateX(4px);
+    }
+
+    .url-preview {
+      font-size: 0.76rem;
+      color: var(--muted);
+      word-break: break-all;
+      max-width: 300px;
+    }
+
+    .portal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 4, 12, 0.78);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 18px;
+      z-index: 5000;
+    }
+
+    .portal-overlay.open {
+      display: flex;
+      animation: fadeIn 0.25s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .portal-dialog {
+      width: min(1280px, 100%);
+      height: 82vh;
+      background: #060b1b;
+      border: 2px solid var(--neon-cyan);
+      border-radius: 20px;
+      box-shadow: 0 0 40px rgba(0, 247, 255, 0.45), 0 0 80px rgba(162, 56, 255, 0.35);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: slideUp 0.35s ease;
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(60px) scale(0.96); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    .portal-bar {
+      padding: 12px 16px;
+      background: linear-gradient(90deg, #0b1634, #1b0c34);
+      border-bottom: 1px solid rgba(0, 247, 255, 0.35);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .portal-info h3 {
+      font-size: 1rem;
+      color: var(--neon-cyan);
+    }
+
+    .portal-info small {
+      color: var(--muted);
+      font-size: 0.78rem;
+      display: block;
+    }
+
+    .portal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .portal-body {
+      flex: 1;
+      position: relative;
+      background: #03060f;
+    }
+
+    .portal-iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: #fff;
+    }
+
+    .auto-launch-banner {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      background: rgba(8, 16, 38, 0.94);
+      border: 1.5px solid var(--neon-green);
+      border-radius: 14px;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 0 24px rgba(0, 255, 153, 0.3);
+    }
+
+    .auto-launch-banner span {
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .inline-dock {
+      background: var(--panel);
+      border: 1.5px solid rgba(0, 255, 153, 0.4);
+      border-radius: 16px;
+      padding: 16px;
+      margin-top: 24px;
+      text-align: center;
+    }
+
+    .inline-dock p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 680px) {
+      .portal-dialog { height: 88vh; }
+      .hero { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora-bg"></div>
+  <canvas id="vfxCanvas"></canvas>
+
+  <div class="app-shell" id="appShell">
+    <header class="hero">
+      <h1>Order Cart Receipt Airplane Map Flexbox Puzzle Doom Link Guide 2026</h1>
+      <p>Public Hybrid Portal Edition — Click any <strong>Flexbox Title</strong> or <strong>Branch Table Link</strong>. GitHub Pages opens directly inside the portal; clickjacking-protected domains (Base44 &amp; NimbleFox) auto-launch immediately in a new tab with zero blocked walls.</p>
+
+      <div class="toolbar">
+        <button class="neon-btn" id="btnMusic">🎵 Synth Music: OFF</button>
+        <button class="neon-btn active" id="btnVoice">🗣️ AI Voices: ON</button>
+        <button class="neon-btn active" id="btnSfx">⚡ SFX & Hover VFX: ON</button>
+        <button class="neon-btn active" id="btnAutoEscape">🚀 Auto-Escape Frame Blocks: ON</button>
+        <button class="neon-btn" id="btnVR">🥽 VR 3D HUD: OFF</button>
+        <button class="neon-btn" id="btnFireworks">🎆 Test Fireworks</button>
+      </div>
+
+      <div class="status-strip">
+        <div>Total Links: <strong id="totalCount">23</strong> | Branches: <strong id="branchCount">5</strong> | Access: <strong>Public</strong></div>
+        <div>Last Triggered VFX: <strong id="vfxStatus">Standby</strong></div>
+        <div>Voice Persona: <strong id="voiceStatus">Ready</strong></div>
+      </div>
+    </header>
+
+    <section class="flex-section">
+      <div class="section-heading">
+        <span>⚡ Interactive Flexbox Titles (Click to Open Portal Immediately)</span>
+        <span style="font-size:0.8rem;color:var(--neon-cyan);">2s Ease Neon Glow + Hover FX</span>
+      </div>
+      <div class="flexbox-grid" id="flexboxGrid"></div>
+    </section>
+
+    <section id="branchesContainer"></section>
+
+    <div class="inline-dock">
+      <p>💡 <strong>Click-Outside Fireworks Dismissal:</strong> Click anywhere outside the popped-up Portal Dialog to dismiss it immediately with <strong>Fireworks ("Lusis") + Sound Effects</strong>. All 23 links are public for all visitors.</p>
+    </div>
+  </div>
+
+  <div class="portal-overlay" id="portalOverlay">
+    <div class="portal-dialog" id="portalDialog">
+      <div class="portal-bar">
+        <div class="portal-info">
+          <h3 id="portalTitle">Portal Browser</h3>
+          <small id="portalMeta">Branch • Class • Distributor</small>
+        </div>
+        <div class="portal-actions">
+          <button class="neon-btn" id="btnReloadPortal">🔄 Reload Frame</button>
+          <a class="neon-btn" id="btnOpenExternal" href="#" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">🚀 Open New Tab</a>
+          <button class="neon-btn" id="btnSpeakAgain">🗣️ Repeat AI Voice</button>
+          <button class="neon-btn" id="btnClosePortal">✖ Close + Fireworks</button>
+        </div>
+      </div>
+      <div class="portal-body">
+        <iframe id="portalIframe" class="portal-iframe" title="Public Hybrid Portal Viewer"></iframe>
+        <div class="auto-launch-banner" id="autoLaunchBanner">
+          <span id="autoLaunchText">Auto-Escape active: External frame-protected site launched in a new tab.</span>
+          <a class="neon-btn" id="bannerOpenLink" href="#" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">⚡ Launch Again</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const LINK_GROUPS = [
+      {
+        branch: "Branch 1: Hybrid Portal & Vault Sync Command",
+        classType: "Core Infrastructure / Portal Console",
+        distributor: "GitHub Pages & Base44",
+        voicePersona: "Commander Nova",
+        items: [
+          {
+            title: "Hybrid Portal Clickjacking Consent Console (Dec 19)",
+            url: "https://ragesband1.github.io/December-19-2026-HYBRID-PORTAL-CLICKJACKING-CONSENT-CONSOLE/",
+            className: "Consent Console",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "Doomsday Hybrid Portal & Mutant Ferris Wheel",
+            url: "https://ragesband1.github.io/December-20-2026-Doomsday-Hybrid-Portal-amp-Mutant-Ferris-Wheel/",
+            className: "Doomsday Portal",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "Laughing Chronos Vault Sync",
+            url: "https://laughing-chronos-vault-sync.base44.app",
+            className: "Vault Sync App",
+            distributor: "Base44",
+            type: "external"
+          }
+        ]
+      },
+      {
+        branch: "Branch 2: Order, Cart & Receipt Extraction Vault",
+        classType: "E-Commerce & TikTok Order Vault",
+        distributor: "GitHub Pages",
+        voicePersona: "Receipt Oracle",
+        items: [
+          {
+            title: "Total Order Extraction Cart TikTok Phone Vault",
+            url: "https://ragesband1.github.io/December-20-202-Link-Total-Order-Extraction-Cart-TikTok-Phone-Order-Vault/",
+            className: "Order Vault",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "Total Order Extraction (Dec 20, 2026)",
+            url: "https://ragesband1.github.io/December-20-2026-Total-Order-Extraction/",
+            className: "Receipt Extractor",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "My TikTok Orders Phone Only Private",
+            url: "https://ragesband1.github.io/December-20-2026-MY-TIKTOK-ORDERS-PHONE-ONLY-PRIVATE/",
+            className: "Private Order Log",
+            distributor: "GitHub Pages",
+            type: "github"
+          }
+        ]
+      },
+      {
+        branch: "Branch 3: Airplane Map & Dr. Doom Flight Control",
+        classType: "3D VR / 4DX Aviation Simulation",
+        distributor: "GitHub Pages, Base44 & NimbleFox",
+        voicePersona: "Captain Doom Air",
+        items: [
+          {
+            title: "Airplane Map: Dr. Doom Doomsday Flight Challenge",
+            url: "https://ragesband1.github.io/December-20-2026-AIRPLANE-MAP-DR.-DOOM-DOOMSDAY-FLIGHT-CHALLENGE/",
+            className: "Flight Challenge",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "Airplane Map: Dr. Doom's Terminal 3D VR 4DX",
+            url: "https://ragesband1.github.io/December-20-2026-AIRPLANE-MAP-DR.-DOOM-S-TERMINAL-3D-VR-4DX/",
+            className: "3D VR 4DX Terminal",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "Airplane Map: Doomsday Flight Control",
+            url: "https://ragesband1.github.io/December-20-2026-AIRPLANE-MAP-DOOMSDAY-FLIGHT-CONTROL/",
+            className: "Flight Control",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "Doom Flight Path",
+            url: "https://doom-flight-path.base44.app/",
+            className: "Flight Path Radar",
+            distributor: "Base44",
+            type: "external"
+          },
+          {
+            title: "NimbleFox Flight Kit (RvhsblZZZO)",
+            url: "https://nimblefox.ai/g/RvhsblZZZO?ref=kit",
+            className: "AI Interactive Kit",
+            distributor: "NimbleFox.AI",
+            type: "external"
+          },
+          {
+            title: "Airport Rush: Dr. Doom Edition",
+            url: "https://ragesband1.github.io/December-20-2026-Airport-Rush-Dr.-Doom-Edition/",
+            className: "Airport Arcade",
+            distributor: "GitHub Pages",
+            type: "github"
+          }
+        ]
+      },
+      {
+        branch: "Branch 4: Flexbox Puzzle & Poly vs. Mono Arena",
+        classType: "Puzzle Battle / Doom Madness",
+        distributor: "GitHub Pages, Base44 & NimbleFox",
+        voicePersona: "Archmage Flexbox",
+        items: [
+          {
+            title: "Doom Flex Clash",
+            url: "https://doom-flex-clash.base44.app",
+            className: "Flexbox Clash",
+            distributor: "Base44",
+            type: "external"
+          },
+          {
+            title: "Dr. Doom's Madness: Poly vs. Mono",
+            url: "https://ragesband1.github.io/December-20-2026-Dr.-Doom-s-Madness-Poly-vs-Mono/",
+            className: "Puzzle Battle",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "Flexbox Poly vs. Mono: Defeat Doom's Madness",
+            url: "https://ragesband1.github.io/December-20-2026-Flexbox-Poly-vs.-Mono-Defeat-Doom-s-Madness/",
+            className: "Boss Puzzle",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "NimbleFox Doom Kit (ewxKfKGB1v)",
+            url: "https://nimblefox.ai/g/ewxKfKGB1v?ref=kit",
+            className: "AI Game Kit",
+            distributor: "NimbleFox.AI",
+            type: "external"
+          },
+          {
+            title: "NimbleFox Flexbox Arena Kit (O2bKfvVj9r)",
+            url: "https://nimblefox.ai/g/O2bKfvVj9r?ref=kit",
+            className: "AI Puzzle Kit",
+            distributor: "NimbleFox.AI",
+            type: "external"
+          }
+        ]
+      },
+      {
+        branch: "Branch 5: Guardian Portals & GitHub Anti-Ban Guides",
+        classType: "Security / Protection / Archive",
+        distributor: "GitHub Pages & NimbleFox",
+        voicePersona: "Guardian Sentinel",
+        items: [
+          {
+            title: "My Portal Dec 19 Only (Public Access)",
+            url: "https://ragesband1.github.io/December-20-2026-MY-PORTAL-DEC-19-ONLY-PASSWORD-PROTECTED/",
+            className: "Public Vault",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "My Guardian Portal Dec 19 (AI Dog Guardian)",
+            url: "https://ragesband1.github.io/December-20-2026-MY-GUARDIAN-PORTAL-DEC-19-ONLY-AI-DOG-GUARDIAN/",
+            className: "AI Guardian",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "Dec 19 Full Final 1939–2026 / 2000–2026 No Skips Portal",
+            url: "https://ragesband1.github.io/December-20-2026-DEC-19-FULL-FINAL-1939-2026-2000-2026-NO-SKIPS-GUARDIAN-PORTAL/",
+            className: "Archive Gate",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "Pano Hindi Ma-Ban sa GitHub Forever (Interactive)",
+            url: "https://ragesband1.github.io/December-20-2026-PANO-HINDI-MABAN-SA-GITHUB-FOREVER-INTERACTIVE/",
+            className: "Interactive Guide",
+            distributor: "GitHub Pages",
+            type: "github"
+          },
+          {
+            title: "NimbleFox Anti-Ban Guide (gMv772Yvsy)",
+            url: "https://nimblefox.ai/g/gMv772Yvsy",
+            className: "AI Guide",
+            distributor: "NimbleFox.AI",
+            type: "external"
+          },
+          {
+            title: "Pano Hindi Ma-Ban sa GitHub By NimbleFox.AI",
+            url: "https://ragesband1.github.io/December-20-2026-Pano-Hindi-Ma-Ban-Sa-Github-By-Nimblefox.AI/",
+            className: "Guide Mirror",
+            distributor: "GitHub Pages",
+            type: "github"
+          }
+        ]
+      }
+    ];
+
+    let voiceEnabled = true;
+    let sfxEnabled = true;
+    let musicEnabled = false;
+    let autoEscapeEnabled = true;
+    let vrEnabled = false;
+    let currentItem = null;
+    let audioCtx = null;
+    let musicInterval = null;
+
+    function ensureAudio() {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+    }
+
+    function playTone(freq, type = "sine", duration = 0.25, gainVal = 0.08, endFreq = null) {
+      if (!sfxEnabled) return;
+      ensureAudio();
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      if (endFreq !== null) osc.frequency.exponentialRampToValueAtTime(Math.max(20, endFreq), audioCtx.currentTime + duration);
+      gain.gain.setValueAtTime(gainVal, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + duration);
+    }
+
+    function playHoverFxSound(fxType) {
+      if (!sfxEnabled) return;
+      if (fxType === "Aurora Borealis") {
+        playTone(440, "sine", 0.35, 0.04, 660);
+        setTimeout(() => playTone(587, "triangle", 0.35, 0.03, 880), 60);
+      } else if (fxType === "Hamewave") {
+        playTone(220, "sawtooth", 0.4, 0.045, 780);
+      } else if (fxType === "Lightning Meteor") {
+        playTone(900, "square", 0.14, 0.035, 110);
+        setTimeout(() => playTone(160, "sawtooth", 0.28, 0.05, 55), 50);
+      } else {
+        playTone(130, "sawtooth", 0.45, 0.055, 65);
+        setTimeout(() => playTone(311, "triangle", 0.35, 0.035, 196), 80);
+      }
+    }
+
+    function playFireworksSound() {
+      if (!sfxEnabled) return;
+      ensureAudio();
+      [0, 120, 260, 410].forEach((delay, idx) => {
+        setTimeout(() => {
+          playTone(240 + idx * 90, "sawtooth", 0.28, 0.06, 45);
+          playTone(980 + idx * 220, "triangle", 0.18, 0.04, 180);
+        }, delay);
+      });
+    }
+
+    function toggleMusic() {
+      musicEnabled = !musicEnabled;
+      const btn = document.getElementById("btnMusic");
+      btn.textContent = musicEnabled ? "🎵 Synth Music: ON" : "🎵 Synth Music: OFF";
+      btn.classList.toggle("active", musicEnabled);
+
+      if (musicEnabled) {
+        ensureAudio();
+        const notes = [110, 130.81, 146.83, 164.81, 196, 164.81, 146.83, 130.81];
+        let step = 0;
+        musicInterval = setInterval(() => {
+          if (!musicEnabled) return;
+          const n = notes[step % notes.length];
+          const osc = audioCtx.createOscillator();
+          const g = audioCtx.createGain();
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(n, audioCtx.currentTime);
+          g.gain.setValueAtTime(0.035, audioCtx.currentTime);
+          g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.42);
+          osc.connect(g);
+          g.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 0.42);
+          step++;
+        }, 420);
+      } else {
+        clearInterval(musicInterval);
+      }
+    }
+
+    const personas = [
+      { name: "Commander Nova", pitch: 1.25, rate: 1.05 },
+      { name: "Dr. Doom AI", pitch: 0.65, rate: 0.88 },
+      { name: "Aurora Oracle", pitch: 1.45, rate: 0.98 },
+      { name: "Archmage Prometheum", pitch: 0.8, rate: 0.94 },
+      { name: "Cyber Sentinel", pitch: 1.05, rate: 1.12 }
+    ];
+
+    function speakPersona(text, index = 0) {
+      if (!voiceEnabled || !("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const voices = window.speechSynthesis.getVoices();
+      const p = personas[index % personas.length];
+      const utter = new SpeechSynthesisUtterance(text);
+      if (voices.length > 0) utter.voice = voices[index % voices.length];
+      utter.pitch = p.pitch;
+      utter.rate = p.rate;
+      document.getElementById("voiceStatus").textContent = p.name;
+      window.speechSynthesis.speak(utter);
+    }
+
+    const canvas = document.getElementById("vfxCanvas");
+    const ctx = canvas.getContext("2d");
+    let particles = [], beams = [], bolts = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    function spawnFireworks(cx, cy, count = 65) {
+      const colors = ["#00f7ff", "#ff00e6", "#00ff99", "#ffd000", "#ff2e4c", "#a238ff"];
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.2;
+        const speed = 2 + Math.random() * 7;
+        particles.push({
+          x: cx, y: cy,
+          vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed,
+          life: 1, decay: 0.015 + Math.random() * 0.02,
+          size: 2 + Math.random() * 3.5,
+          color: colors[Math.floor(Math.random() * colors.length)]
+        });
+      }
+    }
+
+    function spawnHoverVFX(x, y) {
+      const modes = ["Aurora Borealis", "Hamewave", "Lightning Meteor", "Prometheum Doom Mage"];
+      const mode = modes[Math.floor(Math.random() * modes.length)];
+      document.getElementById("vfxStatus").textContent = mode;
+      playHoverFxSound(mode);
+
+      if (mode === "Aurora Borealis") {
+        for (let i = 0; i < 20; i++) {
+          particles.push({
+            x: x + (Math.random() - 0.5) * 140, y: y + (Math.random() - 0.5) * 50,
+            vx: (Math.random() - 0.5) * 1.6, vy: -1 - Math.random() * 2.5,
+            life: 1, decay: 0.025, size: 4 + Math.random() * 6,
+            color: i % 2 === 0 ? "#00ff99" : "#00f7ff"
+          });
+        }
+      } else if (mode === "Hamewave") {
+        beams.push({ x, y, life: 1, color: "#00f7ff" });
+      } else if (mode === "Lightning Meteor") {
+        bolts.push({ x1: x + (Math.random() - 0.5) * 120, y1: 0, x2: x, y2: y, life: 1, color: "#ffd000" });
+      } else {
+        spawnFireworks(x, y, 22);
+      }
+    }
+
+    function animateVFX() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx; p.y += p.vy; p.vy += 0.06; p.life -= p.decay;
+        if (p.life <= 0) { particles.splice(i, 1); continue; }
+        ctx.globalAlpha = p.life; ctx.fillStyle = p.color;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2); ctx.fill();
+      }
+      for (let i = beams.length - 1; i >= 0; i--) {
+        const b = beams[i]; b.life -= 0.04;
+        if (b.life <= 0) { beams.splice(i, 1); continue; }
+        ctx.globalAlpha = b.life;
+        const grad = ctx.createLinearGradient(0, b.y, canvas.width, b.y);
+        grad.addColorStop(0, "transparent"); grad.addColorStop(0.5, b.color); grad.addColorStop(1, "transparent");
+        ctx.fillStyle = grad; ctx.fillRect(0, b.y - 10 * b.life, canvas.width, 20 * b.life);
+      }
+      for (let i = bolts.length - 1; i >= 0; i--) {
+        const l = bolts[i]; l.life -= 0.06;
+        if (l.life <= 0) { bolts.splice(i, 1); continue; }
+        ctx.globalAlpha = l.life; ctx.strokeStyle = l.color; ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(l.x1, l.y1);
+        ctx.lineTo((l.x1 + l.x2) / 2 + (Math.random() - 0.5) * 40, (l.y1 + l.y2) / 2);
+        ctx.lineTo(l.x2, l.y2); ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(animateVFX);
+    }
+    animateVFX();
+
+    const flexboxGrid = document.getElementById("flexboxGrid");
+    const branchesContainer = document.getElementById("branchesContainer");
+    let globalIndex = 0;
+
+    LINK_GROUPS.forEach((group, gIdx) => {
+      const block = document.createElement("div");
+      block.className = "branch-block";
+      block.innerHTML = `
+        <div class="branch-header">
+          <h2>${group.branch}</h2>
+          <span>Class: ${group.classType} | Distributor: ${group.distributor}</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Link Title (Click to Launch Portal)</th>
+                <th>Class</th>
+                <th>Distributor</th>
+                <th>Auto-Escape</th>
+                <th>URL Preview</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-${gIdx}"></tbody>
+          </table>
+        </div>
+      `;
+      branchesContainer.appendChild(block);
+      const tbody = block.querySelector(`#tbody-${gIdx}`);
+
+      group.items.forEach((item) => {
+        globalIndex++;
+        const idx = globalIndex;
+
+        const card = document.createElement("div");
+        card.className = "flex-title-card";
+        card.innerHTML = `
+          <div class="card-badge-row">
+            <span class="badge">${item.distributor}</span>
+            <span class="badge ${item.type === "external" ? "external" : ""}">${item.type === "github" ? "In-Page Portal" : "Auto-Launch"}</span>
+          </div>
+          <div class="card-title">${idx}. ${item.title}</div>
+          <div class="card-meta">${group.branch.replace(/^Branch \d+:\s*/, "")}</div>
+        `;
+        card.addEventListener("mouseenter", (e) => spawnHoverVFX(e.clientX, e.clientY));
+        card.addEventListener("click", () => openPortal(item, group, idx));
+        flexboxGrid.appendChild(card);
+
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td><strong>${idx}</strong></td>
+          <td><button class="table-link-btn">${item.title}</button></td>
+          <td>${item.className}</td>
+          <td>${item.distributor}</td>
+          <td><span class="badge ${item.type === "external" ? "external" : ""}">${item.type === "github" ? "Iframe" : "Auto-Tab"}</span></td>
+          <td class="url-preview">${item.url}</td>
+        `;
+        const btn = tr.querySelector(".table-link-btn");
+        btn.addEventListener("mouseenter", (e) => spawnHoverVFX(e.clientX, e.clientY));
+        btn.addEventListener("click", () => openPortal(item, group, idx));
+        tbody.appendChild(tr);
+      });
+    });
+
+    document.getElementById("totalCount").textContent = String(globalIndex);
+    document.getElementById("branchCount").textContent = String(LINK_GROUPS.length);
+
+    const portalOverlay = document.getElementById("portalOverlay");
+    const portalTitle = document.getElementById("portalTitle");
+    const portalMeta = document.getElementById("portalMeta");
+    const portalIframe = document.getElementById("portalIframe");
+    const autoLaunchBanner = document.getElementById("autoLaunchBanner");
+    const autoLaunchText = document.getElementById("autoLaunchText");
+    const btnOpenExternal = document.getElementById("btnOpenExternal");
+    const bannerOpenLink = document.getElementById("bannerOpenLink");
+
+    function openPortal(item, group, idx) {
+      currentItem = { item, group, idx };
+      portalTitle.textContent = item.title;
+      portalMeta.textContent = `${group.branch} • ${item.className} • ${item.distributor} • Public`;
+      btnOpenExternal.href = item.url;
+      bannerOpenLink.href = item.url;
+
+      portalIframe.src = item.url;
+
+      if (item.type === "external" && autoEscapeEnabled) {
+        autoLaunchText.textContent = `Clickjacking auto-escape triggered: Opening ${item.distributor} directly in a new public tab.`;
+        autoLaunchBanner.style.display = "flex";
+        window.open(item.url, "_blank", "noopener,noreferrer");
+      } else {
+        autoLaunchBanner.style.display = "none";
+      }
+
+      portalOverlay.classList.add("open");
+      playTone(320, "sine", 0.2, 0.06, 680);
+      speakPersona(`Opening ${item.title} from ${group.branch}`, idx);
+    }
+
+    function closePortalWithFireworks(e) {
+      if (!portalOverlay.classList.contains("open")) return;
+      portalOverlay.classList.remove("open");
+      portalIframe.src = "about:blank";
+      const cx = e && e.clientX ? e.clientX : window.innerWidth / 2;
+      const cy = e && e.clientY ? e.clientY : window.innerHeight / 2;
+      spawnFireworks(cx, cy, 85);
+      spawnFireworks(cx - 160, cy - 80, 45);
+      spawnFireworks(cx + 160, cy - 80, 45);
+      playFireworksSound();
+      document.getElementById("vfxStatus").textContent = "Fireworks Dismiss!";
+    }
+
+    portalOverlay.addEventListener("click", (e) => {
+      if (e.target === portalOverlay) closePortalWithFireworks(e);
+    });
+    document.getElementById("btnClosePortal").addEventListener("click", closePortalWithFireworks);
+    document.getElementById("btnReloadPortal").addEventListener("click", () => {
+      if (!currentItem) return;
+      portalIframe.src = currentItem.item.url;
+    });
+    document.getElementById("btnSpeakAgain").addEventListener("click", () => {
+      if (!currentItem) return;
+      speakPersona(`Opening ${currentItem.item.title} from ${currentItem.group.branch}`, currentItem.idx);
+    });
+
+    document.getElementById("btnMusic").addEventListener("click", toggleMusic);
+    document.getElementById("btnVoice").addEventListener("click", (e) => {
+      voiceEnabled = !voiceEnabled;
+      e.target.textContent = voiceEnabled ? "🗣️ AI Voices: ON" : "🗣️ AI Voices: OFF";
+      e.target.classList.toggle("active", voiceEnabled);
+      if (!voiceEnabled && "speechSynthesis" in window) window.speechSynthesis.cancel();
+    });
+    document.getElementById("btnSfx").addEventListener("click", (e) => {
+      sfxEnabled = !sfxEnabled;
+      e.target.textContent = sfxEnabled ? "⚡ SFX & Hover VFX: ON" : "⚡ SFX & Hover VFX: OFF";
+      e.target.classList.toggle("active", sfxEnabled);
+    });
+    document.getElementById("btnAutoEscape").addEventListener("click", (e) => {
+      autoEscapeEnabled = !autoEscapeEnabled;
+      e.target.textContent = autoEscapeEnabled ? "🚀 Auto-Escape Frame Blocks: ON" : "🚀 Auto-Escape Frame Blocks: OFF";
+      e.target.classList.toggle("active", autoEscapeEnabled);
+    });
+    document.getElementById("btnVR").addEventListener("click", (e) => {
+      vrEnabled = !vrEnabled;
+      document.body.classList.toggle("vr-active", vrEnabled);
+      e.target.textContent = vrEnabled ? "🥽 VR 3D HUD: ON" : "🥽 VR 3D HUD: OFF";
+      e.target.classList.toggle("active", vrEnabled);
+    });
+    document.getElementById("btnFireworks").addEventListener("click", () => {
+      spawnFireworks(window.innerWidth / 2, window.innerHeight / 3, 95);
+      playFireworksSound();
+      document.getElementById("vfxStatus").textContent = "Manual Fireworks!";
+    });
+
+    document.addEventListener("mousemove", (e) => {
+      if (!vrEnabled) return;
+      const rx = ((e.clientY / window.innerHeight) - 0.5) * -8;
+      const ry = ((e.clientX / window.innerWidth) - 0.5) * 8;
+      document.getElementById("appShell").style.transform = `rotateX(${rx}deg) rotateY(${ry}deg) scale(0.97)`;
+    });
+  </script>
+</body>
+</html>
